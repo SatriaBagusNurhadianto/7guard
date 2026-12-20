@@ -4,9 +4,10 @@
 
 ## Current State
 - Default branch: `main`
-- Latest merged PR: #22 (fix/overlapping-replace) — Phase 10 fully closed.
-- Main CI: green (test, security, docker-smoke, fuzz).
-- No open PRs.
+- Head of `fix/pr-b-records`: `91c7154`, 15 commits ahead of `main`.
+- PR #48 (fix/detector-race) merged; #45-#47 before it.
+- Slice 2 minors already present: compressed Content-Type gating (proxy.go:275), block/strip body close and truncated wrapping (proxy.go:380-494).
+- No open PRs on `main`.
 
 ## Completed Phases
 1. SQLi detection
@@ -24,9 +25,9 @@
 - Chore: CC regex 13-19 digits, overlapping-replace fix
 
 ## Next Slices (queued)
-1. Phase 12 design note — next feature (TBD).
-2. Minor: Content-Type gating on compressed path, block-mode body close on error path (low priority).
-3. Fuzz corpus commit from local run (optional).
+1. Fuzz corpus commit from local run (optional, mechanical).
+2. Phase 12 design note — next feature (TBD, needs owner decision).
+3. Slice 2 minors: done on `fix/pr-b-records` (see Current State).
 
 ## Key Files
 - Config: `internal/config/config.go`
